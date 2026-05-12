@@ -1,4 +1,4 @@
-# 
+# Get the ultimate birdeye sniper bot with secure Automation for birdeye sniper bot | low-cap-gem-detection & trailing-stop. Featuring low-cap-gem-detection and trailing-stop, it's
 
 
 
